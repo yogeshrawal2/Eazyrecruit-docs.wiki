@@ -1,0 +1,1 @@
+All Rights Reserved 2021. EazyRecruit [Learn More!](https://www.eazyrecruit.in/)
