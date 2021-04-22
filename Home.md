@@ -1,4 +1,10 @@
-[[_TOC_]]
+Table of Content 
+---
+
+* [Eazyrecruit](#Eazyrecruit)
+   * [Overview](#Overview)
+   * [Setup](#Setup)
+   * [Installation](#Installation)
 
 # EazyRecruit
 
