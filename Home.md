@@ -4,7 +4,7 @@ Table of Content
 * [Eazyrecruit](#Eazyrecruit)
    * [Overview](#Overview)
    * [Setup](#Setup)
-   * [Installation](#Installation)
+   * [Installation Guide](#Installation Guide)
 
 # EazyRecruit
 
