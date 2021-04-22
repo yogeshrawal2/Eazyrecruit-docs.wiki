@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 # EazyRecruit
 
 An AI-enabled open source recruitment software to ease the screening and hiring process 
