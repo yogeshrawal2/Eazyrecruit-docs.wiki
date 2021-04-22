@@ -6,7 +6,7 @@ Table of Content
    * [Setup](#Setup)
       * [Installation](#Installation)
       * [Architecture](#Architecture)
-   * [General Features](#General Features)
+   * [General Features](#General-Features)
 
 
 # EazyRecruit
