@@ -4,7 +4,10 @@ Table of Content
 * [Eazyrecruit](#Eazyrecruit)
    * [Overview](#Overview)
    * [Setup](#Setup)
-   * [Installation Guide](#Installation Guide)
+      * [Installation](#Installation)
+      * [Architecture](#Architecture)
+   * [General Features](#General Features)
+
 
 # EazyRecruit
 
@@ -23,7 +26,7 @@ EazyRecruit can work well for very high-volume recruiting. Importing and dealing
 
 **Web-based and local**: EazyRecruit can be installed in a variety of environments. For the solo recruiter/single user, EazyRecruit can be installed on your local computer, accessible only by you. It can also be installed and accessible via the internet, through a public-facing web server, so multiple users from all over the world can access and use the software together. _Make sure the appropriate measures are taken for the setup that you choose_. 
 
-### Installation Guide
+### Installation
 
 * Docker
    * sudo apt update
